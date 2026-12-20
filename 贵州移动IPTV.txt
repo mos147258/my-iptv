@@ -1,0 +1,1526 @@
+#EXTM3U x-tvg-url="https://epg.zsdc.eu.org/t.xml,http://epg.51zmt.top:8000/e.xml.gz"
+#EXT-X-APP APTV
+#EXT-X-APTV-TYPE remote
+
+# ==================== 央视 ====================
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="HD" group-title="央视",CCTV1 综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225726/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="HD" group-title="央视",CCTV1 综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225777/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="HD" group-title="央视",CCTV1 综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226299/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="SD" group-title="央视",CCTV1 综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226030/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="SD" group-title="央视",CCTV1 综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226127/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="SD" group-title="央视",CCTV1 综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226290/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="HD" group-title="央视",CCTV2 财经
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225706/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="SD" group-title="央视",CCTV2 财经
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226282/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="HD" group-title="央视",CCTV3 综艺
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226008/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="HD" group-title="央视",CCTV3 综艺
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226040/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="HD" group-title="央视",CCTV3 综艺
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226263/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="HD" group-title="央视",CCTV4 中文国际
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225744/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="HD" group-title="央视",CCTV4 中文国际
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225779/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="SD" group-title="央视",CCTV4 中文国际
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225677/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="SD" group-title="央视",CCTV4 中文国际
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226129/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV4-Europe" tvg-name="HD" group-title="央视",CCTV4 中文国际欧洲
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226266/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV4-Europe" tvg-name="HD" group-title="央视",CCTV4 中文国际欧洲
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226268/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV4-America" tvg-name="HD" group-title="央视",CCTV4 中文国际美洲
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226269/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV4-America" tvg-name="HD" group-title="央视",CCTV4 中文国际美洲
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226300/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="HD" group-title="央视",CCTV5 体育
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226024/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="HD" group-title="央视",CCTV5 体育
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226043/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="HD" group-title="央视",CCTV5 体育
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226248/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="HD" group-title="央视",CCTV5 体育
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226259/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV5Plus" tvg-name="HD" group-title="央视",CCTV5+ 体育赛事
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226171/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV5Plus" tvg-name="HD" group-title="央视",CCTV5+ 体育赛事
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226285/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="HD" group-title="央视",CCTV6 电影
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226011/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="HD" group-title="央视",CCTV6 电影
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226250/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="HD" group-title="央视",CCTV7 国防军事
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225745/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="SD" group-title="央视",CCTV7 国防军事
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226235/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="HD" group-title="央视",CCTV8 电视剧
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226005/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="HD" group-title="央视",CCTV8 电视剧
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226244/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="HD" group-title="央视",CCTV9 纪录
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226031/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="SD" group-title="央视",CCTV9 纪录
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226279/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="SD" group-title="央视",CCTV9 纪录
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226291/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="HD" group-title="央视",CCTV10 科教
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225685/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="SD" group-title="央视",CCTV10 科教
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226254/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="HD" group-title="央视",CCTV11 戏曲
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225746/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="SD" group-title="央视",CCTV11 戏曲
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226273/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="HD" group-title="央视",CCTV12 社会与法
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225747/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="SD" group-title="央视",CCTV12 社会与法
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226251/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="HD" group-title="央视",CCTV13 新闻
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225748/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="SD" group-title="央视",CCTV13 新闻
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226245/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="SD" group-title="央视",CCTV13 新闻
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226256/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="SD" group-title="央视",CCTV13 新闻
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226303/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="HD" group-title="央视",CCTV14 少儿
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225727/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="SD" group-title="央视",CCTV14 少儿
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226288/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="HD" group-title="央视",CCTV15 音乐
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225749/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="SD" group-title="央视",CCTV15 音乐
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226247/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="HD" group-title="央视",CCTV16 奥林匹克
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226353/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV16-" tvg-name="HD" group-title="央视",CCTV16 奥林匹克
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226351/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV16-" tvg-name="HD" group-title="央视",CCTV16 奥林匹克
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226356/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="HD" group-title="央视",CCTV17 农业农村
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226027/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="SD" group-title="央视",CCTV17 农业农村
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226168/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV-ShijieDili" tvg-name="HD" group-title="央视",CCTV 世界地理
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225733/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV-ShijieDili" tvg-name="HD" group-title="央视",CCTV 世界地理
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226071/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV-Bingqi" tvg-name="HD" group-title="央视",CCTV 兵器科技
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225676/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV-Bingqi" tvg-name="HD" group-title="央视",CCTV 兵器科技
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226111/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV-WenhuaJingpin" tvg-name="HD" group-title="央视",CCTV 央视文化精品
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225675/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV-WenhuaJingpin" tvg-name="HD" group-title="央视",CCTV 央视文化精品
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226100/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV-NvxingShishang" tvg-name="HD" group-title="央视",CCTV 女性时尚
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225699/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV-NvxingShishang" tvg-name="HD" group-title="央视",CCTV 女性时尚
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226104/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV-HuaijiuJuchang" tvg-name="HD" group-title="央视",CCTV 怀旧剧场
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225765/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV-HuaijiuJuchang" tvg-name="HD" group-title="央视",CCTV 怀旧剧场
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226097/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV-DianshiZhinan" tvg-name="HD" group-title="央视",CCTV 电视指南
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225673/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV-DianshiZhinan" tvg-name="HD" group-title="央视",CCTV 电视指南
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226120/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV-DiyiJuchang" tvg-name="HD" group-title="央视",CCTV 第一剧场
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225702/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV-DiyiJuchang" tvg-name="HD" group-title="央视",CCTV 第一剧场
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226124/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV-FengyunJuchang" tvg-name="HD" group-title="央视",CCTV 风云剧场
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225700/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV-FengyunJuchang" tvg-name="HD" group-title="央视",CCTV 风云剧场
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226107/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV-FengyunZuqiu" tvg-name="HD" group-title="央视",CCTV 风云足球
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225734/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV-FengyunZuqiu" tvg-name="HD" group-title="央视",CCTV 风云足球
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226153/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV-GolfTennis" tvg-name="HD" group-title="央视",CCTV 高尔夫网球
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225674/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV-GolfTennis" tvg-name="HD" group-title="央视",CCTV 高尔夫网球
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226114/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV-FengyunYinyue" tvg-name="HD" group-title="央视",CCTV 风云音乐
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225698/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV-FengyunYinyue" tvg-name="HD" group-title="央视",CCTV 风云音乐
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226083/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV-Taiqiu" tvg-name="HD" group-title="央视",CCTV-央视台球
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226117/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV-Taiqiu" tvg-name="HD" group-title="央视",CCTV-央视台球
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226156/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV-UHD" tvg-name="UHD" group-title="央视",CCTV 超高清
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226319/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CCTV-UHD" tvg-name="UHD" group-title="央视",CCTV 超高清
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226348/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV-Health" tvg-name="HD" group-title="央视",CCTV 卫生健康
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226322/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CGTN" tvg-name="HD" group-title="央视",CGTN
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226265/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CGTN" tvg-name="HD" group-title="央视",CGTN
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226271/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CGTN" tvg-name="HD" group-title="央视",CGTN
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226278/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CGTN" tvg-name="HD" group-title="央视",CGTN
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226281/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CGTN" tvg-name="HD" group-title="央视",CGTN
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226284/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CGTN" tvg-name="HD" group-title="央视",CGTN
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226297/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CGTN" tvg-name="SD" group-title="央视",CGTN
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225664/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CGTN" tvg-name="SD" group-title="央视",CGTN
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226232/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CGTN" tvg-name="SD" group-title="央视",CGTN
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226238/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CGTN" tvg-name="SD" group-title="央视",CGTN
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226239/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CGTN" tvg-name="SD" group-title="央视",CGTN
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226242/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CGTN" tvg-name="SD" group-title="央视",CGTN
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226257/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="CGTN" tvg-name="SD" group-title="央视",CGTN
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226270/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CCTV-Zhongxuesheng" tvg-name="SD" group-title="央视",CCTV 中学生
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225663/1/index.m3u8?fmt=ts2hls
+
+# ==================== 卫视 ====================
+#EXTINF:-1 tvg-id="DragonTV" tvg-name="UHD" group-title="卫视",东方卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226363/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="DragonTV" tvg-name="UHD" group-title="卫视",东方卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226374/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="DragonTV" tvg-name="FHD" group-title="卫视",东方卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225752/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="DragonTV" tvg-name="SD" group-title="卫视",东方卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226055/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="BeijingSatellite" tvg-name="UHD" group-title="卫视",北京卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226345/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="BeijingSatellite" tvg-name="UHD" group-title="卫视",北京卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226359/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="BeijingSatellite" tvg-name="FHD" group-title="卫视",北京卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225754/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="BeijingSatellite" tvg-name="SD" group-title="卫视",北京卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226049/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="SichuanSatellite" tvg-name="UHD" group-title="卫视",四川卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226377/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="SichuanSatellite" tvg-name="UHD" group-title="卫视",四川卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226380/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="SichuanSatellite" tvg-name="FHD" group-title="卫视",四川卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225757/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="SichuanSatellite" tvg-name="SD" group-title="卫视",四川卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226035/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="ShandongSatellite" tvg-name="UHD" group-title="卫视",山东卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226334/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="ShandongSatellite" tvg-name="UHD" group-title="卫视",山东卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226383/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="ShandongSatellite" tvg-name="FHD" group-title="卫视",山东卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225728/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="ShandongSatellite" tvg-name="SD" group-title="卫视",山东卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226066/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="GuangdongSatellite" tvg-name="UHD" group-title="卫视",广东卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226343/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="GuangdongSatellite" tvg-name="UHD" group-title="卫视",广东卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226362/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="GuangdongSatellite" tvg-name="FHD" group-title="卫视",广东卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225720/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="GuangdongSatellite" tvg-name="SD" group-title="卫视",广东卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226041/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="JiangsuSatellite" tvg-name="UHD" group-title="卫视",江苏卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226337/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="JiangsuSatellite" tvg-name="UHD" group-title="卫视",江苏卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226357/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="JiangsuSatellite" tvg-name="FHD" group-title="卫视",江苏卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225751/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="JiangsuSatellite" tvg-name="SD" group-title="卫视",江苏卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226029/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="ZhejiangSatellite" tvg-name="UHD" group-title="卫视",浙江卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226331/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="ZhejiangSatellite" tvg-name="UHD" group-title="卫视",浙江卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226340/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="ZhejiangSatellite" tvg-name="FHD" group-title="卫视",浙江卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225750/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="ZhejiangSatellite" tvg-name="FHD" group-title="卫视",浙江卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225780/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="ZhejiangSatellite" tvg-name="SD" group-title="卫视",浙江卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226110/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="ShenzhenSatellite" tvg-name="UHD" group-title="卫视",深圳卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226365/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="ShenzhenSatellite" tvg-name="UHD" group-title="卫视",深圳卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226366/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="ShenzhenSatellite" tvg-name="FHD" group-title="卫视",深圳卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225712/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="ShenzhenSatellite" tvg-name="SD" group-title="卫视",深圳卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226069/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="HunanSatellite" tvg-name="UHD" group-title="卫视",湖南卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226354/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="HunanSatellite" tvg-name="UHD" group-title="卫视",湖南卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226360/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="HunanSatellite" tvg-name="FHD" group-title="卫视",湖南卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225707/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="HunanSatellite" tvg-name="FHD" group-title="卫视",湖南卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225778/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="HunanSatellite" tvg-name="SD" group-title="卫视",湖南卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226089/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="GuizhouSatellite" tvg-name="UHD" group-title="卫视",贵州卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226389/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="GuizhouSatellite" tvg-name="UHD" group-title="卫视",贵州卫视
+https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
+#EXTINF:-1 tvg-id="GuizhouSatellite" tvg-name="FHD" group-title="卫视",贵州卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225703/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="GuizhouSatellite" tvg-name="FHD" group-title="卫视",贵州卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225776/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="GuizhouSatellite" tvg-name="FHD" group-title="卫视",贵州卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226165/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="GuizhouSatellite" tvg-name="SD" group-title="卫视",贵州卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225771/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="LiaoningSatellite" tvg-name="UHD" group-title="卫视",辽宁卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226315/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="LiaoningSatellite" tvg-name="UHD" group-title="卫视",辽宁卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226349/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="LiaoningSatellite" tvg-name="FHD" group-title="卫视",辽宁卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225717/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="LiaoningSatellite" tvg-name="SD" group-title="卫视",辽宁卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226050/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="ChongqingSatellite" tvg-name="UHD" group-title="卫视",重庆卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226369/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="ChongqingSatellite" tvg-name="UHD" group-title="卫视",重庆卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226314/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="ChongqingSatellite" tvg-name="UHD" group-title="卫视",重庆卫视
+https://lwhtest.cbgcloud.cn/live/cqtv_4k_test.m3u8
+#EXTINF:-1 tvg-id="ChongqingSatellite" tvg-name="FHD" group-title="卫视",重庆卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225686/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="ChongqingSatellite" tvg-name="SD" group-title="卫视",重庆卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226038/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="TianjinSatellite" tvg-name="UHD" group-title="卫视",天津卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226346/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="TianjinSatellite" tvg-name="UHD" group-title="卫视",天津卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226311/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="TianjinSatellite" tvg-name="FHD" group-title="卫视",天津卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225756/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="TianjinSatellite" tvg-name="SD" group-title="卫视",天津卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226067/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="JiangxiSatellite" tvg-name="UHD" group-title="卫视",江西卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226308/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="JiangxiSatellite" tvg-name="UHD" group-title="卫视",江西卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226392/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="JiangxiSatellite" tvg-name="FHD" group-title="卫视",江西卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225710/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="JiangxiSatellite" tvg-name="SD" group-title="卫视",江西卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226063/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="SoutheastSatellite" tvg-name="FHD" group-title="卫视",东南卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225739/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="SoutheastSatellite" tvg-name="SD" group-title="卫视",东南卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226061/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="YunnanSatellite" tvg-name="FHD" group-title="卫视",云南卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225687/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="BingtuanSatellite" tvg-name="FHD" group-title="卫视",兵团卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225722/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="InnerMongoliaSatellite" tvg-name="FHD" group-title="卫视",内蒙古卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225718/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="JilinSatellite" tvg-name="FHD" group-title="卫视",吉林卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225753/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="JilinSatellite" tvg-name="SD" group-title="卫视",吉林卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226078/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="NingxiaSatellite" tvg-name="FHD" group-title="卫视",宁夏卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226371/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="NingxiaSatellite" tvg-name="SD" group-title="卫视",宁夏卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225719/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="AnhuiSatellite" tvg-name="FHD" group-title="卫视",安徽卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225716/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="AnhuiSatellite" tvg-name="SD" group-title="卫视",安徽卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226072/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="ShandongEducationSatellite" tvg-name="FHD" group-title="卫视",山东教育卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225764/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="XinjiangSatellite" tvg-name="FHD" group-title="卫视",新疆卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225759/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="HebeiSatellite" tvg-name="FHD" group-title="卫视",河北卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225713/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="HenanSatellite" tvg-name="FHD" group-title="卫视",河南卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225709/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="HainanSatellite" tvg-name="FHD" group-title="卫视",海南卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226298/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="HainanSatellite" tvg-name="SD" group-title="卫视",海南卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225762/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="HubeiSatellite" tvg-name="FHD" group-title="卫视",湖北卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225708/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="HubeiSatellite" tvg-name="SD" group-title="卫视",湖北卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226044/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="GansuSatellite" tvg-name="FHD" group-title="卫视",甘肃卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225755/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="GansuSatellite" tvg-name="SD" group-title="卫视",甘肃卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226260/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="TibetSatellite" tvg-name="FHD" group-title="卫视",西藏卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225668/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="ShaanxiSatellite" tvg-name="FHD" group-title="卫视",陕西卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225688/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="QinghaiSatellite" tvg-name="FHD" group-title="卫视",青海卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226301/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="QinghaiSatellite" tvg-name="SD" group-title="卫视",青海卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225760/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="HeilongjiangSatellite" tvg-name="FHD" group-title="卫视",黑龙江卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225758/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="HeilongjiangSatellite" tvg-name="SD" group-title="卫视",黑龙江卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226052/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="ShanxiSatellite" tvg-name="SD" group-title="卫视",山西卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225730/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="GuangxiSatellite" tvg-name="SD" group-title="卫视",广西卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225711/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="YanbianSatellite" tvg-name="SD" group-title="卫视",延边卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225721/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="XiamenSatellite" tvg-name="SD" group-title="卫视",厦门卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225761/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="XiamenSatellite" tvg-name="SD" group-title="卫视",厦门卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226246/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="SanshaSatellite" tvg-name="SD" group-title="卫视",三沙卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226324/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="农林卫视" tvg-name="SD" group-title="卫视",农林卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225696/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="ZhejiangSatellite" tvg-name="FHD" group-title="卫视",浙江卫视
+https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+#EXTINF:-1 tvg-id="YanbianSatellite" tvg-name="FHD" group-title="卫视",延边卫视
+https://srs.iyb983.cn/video/CYS/index.m3u8
+#EXTINF:-1 tvg-id="ZhejiangSatellite" tvg-name="HD" group-title="卫视",浙江卫视
+https://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
+#EXTINF:-1 tvg-id="GuizhouSatellite" tvg-name="HD" group-title="卫视",贵州卫视
+https://qnhi-hls.gzstv.com/livegztv-hi/CH01_hd.m3u8
+#EXTINF:-1 tvg-id="GansuSatellite" tvg-name="HD" group-title="卫视",甘肃卫视
+https://live.gstv.com.cn/live/oxfhvoy.m3u8
+#EXTINF:-1 tvg-id="YanbianSatellite" tvg-name="SD" group-title="卫视",延边卫视
+http://stream2.jlntv.cn/jlyb/sd/live.m3u8
+
+# ==================== 省内 ====================
+#EXTINF:-1 tvg-id="Guizhou2" tvg-name="FHD" group-title="省内",贵州2
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225682/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="Guizhou2" tvg-name="FHD" group-title="省内",贵州2
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226119/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="Guizhou3" tvg-name="FHD" group-title="省内",贵州3
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225704/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="Guizhou3" tvg-name="FHD" group-title="省内",贵州3
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226287/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="Guizhou4" tvg-name="FHD" group-title="省内",贵州4
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225740/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="Guizhou4" tvg-name="FHD" group-title="省内",贵州4
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226280/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="Guizhou5" tvg-name="FHD" group-title="省内",贵州5
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225662/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="Guizhou5" tvg-name="FHD" group-title="省内",贵州5
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226277/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="Guizhou6" tvg-name="FHD" group-title="省内",贵州6
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225672/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="Guizhou6" tvg-name="FHD" group-title="省内",贵州6
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226293/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="Guizhou7" tvg-name="FHD" group-title="省内",贵州7
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226274/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="Guizhou7" tvg-name="FHD" group-title="省内",贵州7
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226289/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="Guiyang" tvg-name="FHD" group-title="省内",贵阳
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225743/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="Guiyang" tvg-name="FHD" group-title="省内",贵阳
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226037/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="AnshunNews" tvg-name="FHD" group-title="省内",安顺新闻综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226026/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="AnshunNews" tvg-name="FHD" group-title="省内",安顺新闻综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226054/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="AnshunNews" tvg-name="FHD" group-title="省内",安顺新闻综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226318/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="Bijie1" tvg-name="FHD" group-title="省内",毕节-1
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226002/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="Bijie1" tvg-name="FHD" group-title="省内",毕节-1
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226113/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="Kaili" tvg-name="FHD" group-title="省内",凯里
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226062/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="Kaili" tvg-name="FHD" group-title="省内",凯里
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226094/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="LiupanshuiComprehensive" tvg-name="FHD" group-title="省内",六盘水综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225772/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="Tongren" tvg-name="FHD" group-title="省内",铜仁
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225775/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="Qiannan" tvg-name="FHD" group-title="省内",黔南
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226022/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="QianxinanComprehensive" tvg-name="FHD" group-title="省内",黔西南综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225995/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="QDNTVComprehensive" tvg-name="FHD" group-title="省内",QDNTV 综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226033/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="QDNTVComprehensive" tvg-name="FHD" group-title="省内",QDNTV 综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226091/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="LeishanComprehensive" tvg-name="FHD" group-title="省内",雷山综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225998/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="LeishanComprehensive" tvg-name="FHD" group-title="省内",雷山综合
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226130/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="Wengan" tvg-name="FHD" group-title="省内",瓮安
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226294/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="GuizhouMobileTV" tvg-name="SD" group-title="省内",贵州移动电视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225774/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="TongziMedia" tvg-name="SD" group-title="省内",桐梓融媒
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226095/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="ShiQianXinWen" tvg-name="FHD" group-title="省内",石阡新闻
+http://cmsrtmp.todcy.cn/live/154/c6cc918d93fc47b1ad882de4c80eb496/c6cc918d93fc47b1ad882de4c80eb496.m3u8
+
+#EXTINF:-1 tvg-id="WangMoZongHe" tvg-name="FHD" group-title="省内",望谟综合
+http://cmsrtmp.todcy.cn/live/167/64df598530b044a68632460c53cffb09/64df598530b044a68632460c53cffb09.m3u8
+
+#EXTINF:-1 tvg-id="SanduXinWenZongHe" tvg-name="FHD" group-title="省内",三都新闻综合
+http://cmsrtmp.todcy.cn/live/dcsd/7d313580bfea4e48bd72133f8c0a5206/7d313580bfea4e48bd72133f8c0a5206.m3u8
+
+#EXTINF:-1 tvg-id="Guizhou2" tvg-name="HD" group-title="省内",贵州2
+https://qnhi-hls.gzstv.com/livegztv-hi/CH02_hi.m3u8
+
+#EXTINF:-1 tvg-id="Guizhou3" tvg-name="HD" group-title="省内",贵州3
+https://qnhi-hls.gzstv.com/livegztv-hi/CH03_hi.m3u8
+
+#EXTINF:-1 tvg-id="Guizhou4" tvg-name="HD" group-title="省内",贵州4
+https://qnhi-hls.gzstv.com/livegztv-hi/CH04_hi.m3u8
+
+#EXTINF:-1 tvg-id="Guizhou5" tvg-name="HD" group-title="省内",贵州5
+https://qnhi-hls.gzstv.com/livegztv-hi/CH05_hi.m3u8
+
+#EXTINF:-1 tvg-id="Guizhou6" tvg-name="HD" group-title="省内",贵州6
+https://qnhi-hls.gzstv.com/livegztv-hi/CH06_hi.m3u8
+
+#EXTINF:-1 tvg-id="Guizhou7" tvg-name="HD" group-title="省内",贵州7
+https://qnhi-hls.gzstv.com/livegztv-hi/CH09_hi.m3u8
+
+#EXTINF:-1 tvg-id="GuizhouMobileTV" tvg-name="HD" group-title="省内",贵州移动电视
+https://qnhi-hls.gzstv.com/livegztv-hi/CH13_hi.m3u8
+
+# ==================== 其他 ====================
+#EXTINF:-1 tvg-id="CETV" tvg-name="FHD" group-title="其他",CETV
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226304/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CETV1" tvg-name="FHD" group-title="其他",CETV-1
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225723/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CETV2" tvg-name="SD" group-title="其他",CETV-2
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226332/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="CETV4" tvg-name="FHD" group-title="其他",CETV-4
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226338/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="QTV1" tvg-name="FHD" group-title="其他",QTV-1
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225693/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="Faxianzhilv" tvg-name="SD" group-title="其他",中央新影发现之旅
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226162/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="ShuhuaChannel" tvg-name="SD" group-title="其他",书画频道
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225680/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="YoumanCartoon" tvg-name="SD" group-title="其他",优漫卡通
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225763/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="YouGouWu" tvg-name="SD" group-title="其他",优购物
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226368/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="BeijingKaku" tvg-name="FHD" group-title="其他",北京卡酷
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225732/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="BeijingJiayouGouwu" tvg-name="FHD" group-title="其他",北京家有购物
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226057/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="BeijingJiayouGouwu" tvg-name="FHD" group-title="其他",北京家有购物
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226068/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="JiajiaCartoon" tvg-name="SD" group-title="其他",嘉佳卡通
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225690/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="GuoxueChannel" tvg-name="SD" group-title="其他",国学频道
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225692/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="TianyuanGo" tvg-name="FHD" group-title="其他",天元围棋
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225714/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="TianyuanGo" tvg-name="FHD" group-title="其他",天元围棋
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226341/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="JiangsuCaifutianxia" tvg-name="FHD" group-title="其他",江苏财富天下
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226145/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="HunanKuailechuidiao" tvg-name="FHD" group-title="其他",湖南快乐垂钓
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226386/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="GlobalWonders" tvg-name="SD" group-title="其他",环球奇观
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225681/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="JingcaiSquareDance" tvg-name="FHD" group-title="其他",睛彩广场舞
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226342/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="JingcaiSports" tvg-name="FHD" group-title="其他",睛彩竞技
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226292/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="JingcaiBasketball" tvg-name="FHD" group-title="其他",睛彩篮球
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226323/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="JingcaiYouth" tvg-name="FHD" group-title="其他",睛彩青少
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226160/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="JishiKejiao" tvg-name="FHD" group-title="其他",纪实科教
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226075/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="JishiKejiao" tvg-name="FHD" group-title="其他",纪实科教
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226105/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="ChongqingQimo" tvg-name="SD" group-title="其他",重庆汽摩
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225736/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="JinyingCartoon" tvg-name="FHD" group-title="其他",金鹰卡通
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225731/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="JinyingCartoon" tvg-name="FHD" group-title="其他",金鹰卡通
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226296/1/index.m3u8?fmt=ts2hls
+
+#EXTINF:-1 tvg-id="JinyingDocumentary" tvg-name="FHD" group-title="其他",金鹰纪实
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225671/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="JinyingDocumentary" tvg-name="FHD" group-title="其他",金鹰纪实
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226064/1/index.m3u8?fmt=ts2hls
+
+# ==================== 地方 ====================
+#EXTINF:-1 tvg-id="ChiZhouXinWenZongHe" tvg-name="FHD" group-title="地方",池州新闻综合
+http://gbds.chiznews.com:8037/live/xwzh.m3u8
+
+#EXTINF:-1 tvg-id="TongLingXinWenZongHe" tvg-name="FHD" group-title="地方",铜陵新闻综合
+https://p8.vzan.com/slowlive/536089074155663092/live.m3u8?zbid=639013&tpid=814175747
+
+#EXTINF:-1 tvg-id="BoZhouNongCunPinDao" tvg-name="FHD" group-title="地方",亳州农村频道
+http://zbbf2.ahbztv.com/live/418.m3u8
+
+#EXTINF:-1 tvg-id="MaAnShanZongHePinDao" tvg-name="FHD" group-title="地方",马鞍山综合频道
+https://live.masbcx.cn/37da93f77452420d8990a9e91d865b81/94a165a5a7104676b7c68e39b4917d20.m3u8?auth_key=2334657789-9dd6b0079eb842f3a29bba1254dfedc3-0-2175f4b991c6e69d890d998237654a14
+
+#EXTINF:-1 tvg-id="MaAnShanKeJiaoShengHuo" tvg-name="FHD" group-title="地方",马鞍山科教生活
+https://live.masbcx.cn/fe60c7f6a746404590186208394ceb43/935bce782af148c18a8048eabb0d7afa.m3u8?auth_key=2334657804-859d6a4ae6094480b20ff635612cd14d-0-8151ea4280c5f6a71fad438456ffa6df
+
+#EXTINF:-1 tvg-id="HuaiBeiKuangYeXinWenZongHe" tvg-name="FHD" group-title="地方",淮北矿业新闻综合
+http://xcblive.hbcoal.com/3/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="MengChengXinWenPinDao" tvg-name="FHD" group-title="地方",蒙城新闻频道
+https://p2hs.vzan.com/200263/698384284379943742/live.m3u8?zbid=200263&tpid=1914190744
+#EXTINF:-1 tvg-id="MengChengXinWenPinDao" tvg-name="FHD" group-title="地方",蒙城新闻频道
+https://play-hsbj.vzan.com/200263/698384284379943742/live.m3u8
+
+#EXTINF:-1 tvg-id="YanQingDianShiTai" tvg-name="FHD" group-title="地方",延庆电视台
+https://videoplaynew.yanqingrmzx.com/yq/ds.m3u8
+
+#EXTINF:-1 tvg-id="ShunYiDianShi" tvg-name="FHD" group-title="地方",顺义电视
+https://livebjsy.chinamcache.com/live/zb01.m3u8
+
+#EXTINF:-1 tvg-id="BiShanZongHePinDao" tvg-name="FHD" group-title="地方",璧山综合频道
+http://222.179.42.129:8181/hls1.m3u8
+
+#EXTINF:-1 tvg-id="DianJiangZongHePinDao" tvg-name="FHD" group-title="地方",垫江综合频道
+https://play-sh.quklive.com/live/1767062668215060.m3u8
+
+#EXTINF:-1 tvg-id="FuZhouZongHe" tvg-name="FHD" group-title="地方",福州综合
+http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
+
+#EXTINF:-1 tvg-id="FuZhouShengHuo" tvg-name="FHD" group-title="地方",福州生活
+http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+
+#EXTINF:-1 tvg-id="FuZhouShaoEr" tvg-name="FHD" group-title="地方",福州少儿
+http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+
+#EXTINF:-1 tvg-id="NingDeWenHuaLvYou" tvg-name="FHD" group-title="地方",宁德文化旅游
+https://live.0593tv.cn/live/pq5nedomj7bu.m3u8
+
+#EXTINF:-1 tvg-id="ShaoWuXinWenPinDao" tvg-name="FHD" group-title="地方",邵武新闻频道
+http://lxhls.yisoftai.com/live/hw_lxlive.m3u8
+
+#EXTINF:-1 tvg-id="ChangLeZongHe" tvg-name="FHD" group-title="地方",长乐综合
+https://p8.vzan.com/slowlive/691013350462987151/live.m3u8
+
+#EXTINF:-1 tvg-id="JinJiangDianShiTai" tvg-name="FHD" group-title="地方",晋江电视台
+https://live.ijjnews.com/jjtv/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="DingXiZongHePinDao" tvg-name="FHD" group-title="地方",定西综合频道
+http://play.kankanlive.com/live/1745232061100288.m3u8
+
+#EXTINF:-1 tvg-id="JingYuanZongHePinDao" tvg-name="FHD" group-title="地方",靖远综合频道
+http://play.kankanlive.com/live/1756882864967208.m3u8
+
+#EXTINF:-1 tvg-id="YuMenZongHePinDao" tvg-name="FHD" group-title="地方",玉门综合频道
+http://live.yumentv.cn:30600/hls/_PfBKgfNR/playlist.m3u8
+
+#EXTINF:-1 tvg-id="GuLangZongHePinDao" tvg-name="FHD" group-title="地方",古浪综合频道
+http://play.kankanlive.com/live/1711282408137964.m3u8
+
+#EXTINF:-1 tvg-id="LongXiZongHePinDao" tvg-name="FHD" group-title="地方",陇西综合频道
+http://play.kankanlive.com/live/1733904632183369.m3u8
+
+#EXTINF:-1 tvg-id="TianZhuZongHePinDao" tvg-name="FHD" group-title="地方",天祝综合频道
+http://play.kankanlive.com/live/1656487214793905.m3u8
+
+#EXTINF:-1 tvg-id="QingYuanXinWenZongHe" tvg-name="FHD" group-title="地方",清远新闻综合
+https://vlivestream.qyrb.cn/qyLiveSlow/74.m3u8
+
+#EXTINF:-1 tvg-id="WuZhouXinWenZongHe" tvg-name="FHD" group-title="地方",梧州新闻综合
+http://live.wuzhourm.cn/xwzh/index.m3u8
+
+#EXTINF:-1 tvg-id="WuZhouJiaoYuShengHuo" tvg-name="FHD" group-title="地方",梧州教育生活
+http://live.wuzhourm.cn/jysh/index.m3u8
+
+#EXTINF:-1 tvg-id="LaiBinZongHePinDao" tvg-name="FHD" group-title="地方",来宾综合频道
+http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HengZhouXinWenZongHe" tvg-name="FHD" group-title="地方",横州新闻综合
+http://live.nnnews.net/video/s10004-hzstv-hd/index.m3u8
+
+#EXTINF:-1 tvg-id="LingYunZongHe" tvg-name="FHD" group-title="地方",凌云综合
+https://lives.myun.tv/live/lnp683z5.m3u8
+
+#EXTINF:-1 tvg-id="ShiJiaZhuangWenHuaYuLe" tvg-name="FHD" group-title="地方",石家庄文化娱乐
+https://live.sjzntv.cn/rftlive/849ad206f7744df093416f1f546d370a/849ad206f7744df093416f1f546d370a.m3u8
+
+#EXTINF:-1 tvg-id="HeNanXinWen" tvg-name="FHD" group-title="地方",河南新闻
+https://hngd-cdn-hls-pull-tx-1.hntv.tv/saas_live/6b74358e0b514f8bbe95640403a91445/playlist.m3u8?wsSecret=f0f60173cd9c52c693cc5aec0f98138d&wsTime=1978133090
+
+#EXTINF:-1 tvg-id="JiaoZuoZongHePinDao" tvg-name="FHD" group-title="地方",焦作综合频道
+http://zhpull.dxhmt.cn/jiaozuo/b75a92c9503e47cf9e89f7ff247b65f2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JiaoZuoGongGongPinDao" tvg-name="FHD" group-title="地方",焦作公共频道
+http://zhpull.dxhmt.cn/jiaozuo/29b65b69130c4ef1a3283cc7b913da05/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ZhuMaDianXinWenZongHe" tvg-name="FHD" group-title="地方",驻马店新闻综合
+https://p2hs.vzan.com/slowlive/856224149274600377/live.m3u8
+
+#EXTINF:-1 tvg-id="ZhuMaDianKeJiaoPinDao" tvg-name="FHD" group-title="地方",驻马店科教频道
+https://p2hs.vzan.com/slowlive/321018633543177423/live.m3u8
+
+#EXTINF:-1 tvg-id="YongChengXinWenZongHe" tvg-name="FHD" group-title="地方",永城新闻综合
+http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8
+
+#EXTINF:-1 tvg-id="ShangJieDianShiTai" tvg-name="FHD" group-title="地方",上街电视台
+http://tvpull.dxhmt.cn:9081/tv/10106-1.m3u8
+
+#EXTINF:-1 tvg-id="XingYangZongHe" tvg-name="FHD" group-title="地方",荥阳综合
+http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8
+
+#EXTINF:-1 tvg-id="XinYeZongHe" tvg-name="FHD" group-title="地方",新野综合
+http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8
+
+#EXTINF:-1 tvg-id="YanJinZongHePinDao" tvg-name="FHD" group-title="地方",延津综合频道
+http://tvpull.dxhmt.cn:9081/tv/10726-1.m3u8
+
+#EXTINF:-1 tvg-id="ShanZhouZongHePinDao" tvg-name="FHD" group-title="地方",陕州综合频道
+http://tvpull.dxhmt.cn:9081/tv/11203-1.m3u8
+
+#EXTINF:-1 tvg-id="HuaLongYouXian" tvg-name="FHD" group-title="地方",华龙有线
+http://tvpull.dxhmt.cn:9081/tv/10902-1.m3u8
+
+#EXTINF:-1 tvg-id="XiangYangJingJiShengHuo" tvg-name="FHD" group-title="地方",襄阳经济生活
+https://34911-live.hlsplay.aodianyun.com/tv_radio_34911/tv_channel_2675.m3u8?auth_key=3341354196-0-0-4f57d23b9b993662753a7fcc254d244d&extra_key=DvfpyLJ32Vv8klXZFfP-IuLn8RqvXLeY1cyJjgBe8SL4ayNpI7gvFlgroM_-85oAJpNCVJbKFDvFkEhrbok3c1x_3s0yqt_jYRqUczWbiRGefRfLwgZaPDbUv0FS0c4Li6h03g-xAkuRHmAGMLa2n144WBXri9f7s2VqOvjmPjU
+
+#EXTINF:-1 tvg-id="YiChangZongHe" tvg-name="FHD" group-title="地方",宜昌综合
+https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
+
+#EXTINF:-1 tvg-id="YiChangLvYouShengHuo" tvg-name="FHD" group-title="地方",宜昌旅游生活
+https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+
+#EXTINF:-1 tvg-id="JingMenXinWenZongHe" tvg-name="FHD" group-title="地方",荆门新闻综合
+https://jingmen-live21.cjyun.org/10101/s10101-jmnews.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-9bbdf1e961c3ba64dcd8d00f6d5dfff0
+
+#EXTINF:-1 tvg-id="JingMenKeJiaoWenLv" tvg-name="FHD" group-title="地方",荆门科教文旅
+https://jingmen-live21.cjyun.org/10101/s10101-jmjytv.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-1e90257c8c16a64505ae51e378086271
+
+#EXTINF:-1 tvg-id="SuiZhouNongCun" tvg-name="FHD" group-title="地方",随州农村
+https://34766.hlsplay.aodianyun.com/guangdianyun_34766/tv_channel_305.m3u8?auth_key=3302215637-0-0-ced6f406c4ff6e16edb0959f7d6600c5&extra_key=Z7grDZO4e_1OJTbTzz9CB1XhDyBay1lf_GPwKh_Q1ye7qTAt80lk4bAnyqM1YtS7-cCnEE600CDUMfLyba0O3pOROiZm7BHYTGFQuWxWiS176QsQu9OY_VTcvIkwzij3U_hgBqEW2Ko-M2oKgnFWVKgLft8SROIMGz1ZpWAPorQ
+
+#EXTINF:-1 tvg-id="XianFengXinWenZongHe" tvg-name="FHD" group-title="地方",咸丰新闻综合
+https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_3567.m3u8?auth_key=4867549325-0-0-cc7ce201270f1bfda8bd5c54e0e5739c&extra_key=hKfYhS2z6614oV0yCs-AFVt7IpvlJJgoGCHOij1q2onFz-Yr5Us2Cd41rIlv4l1XjWrMXCVgYMdOmrNAgjF2W_2a6vxf1HxtHHoYEC6BCIqSeo4VGtaHFxadD2xtzAtmsjFPKB3DP_Ev_ci_KC8TQllAks-AnwmJWoohc4XLA6Q
+
+#EXTINF:-1 tvg-id="MaChengZongHe" tvg-name="FHD" group-title="地方",麻城综合
+https://video.yscxy.cn:8888/mctv1.m3u8
+
+#EXTINF:-1 tvg-id="SuZhouXinWenZongHe" tvg-name="FHD" group-title="地方",苏州新闻综合
+https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
+
+#EXTINF:-1 tvg-id="SuZhouSheHuiJingJi" tvg-name="FHD" group-title="地方",苏州社会经济
+https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
+
+#EXTINF:-1 tvg-id="ZhenJiangXinWenShiZheng" tvg-name="FHD" group-title="地方",镇江新闻时政
+http://zjtv-wshls.homecdn.com/live/2aa50.m3u8
+
+#EXTINF:-1 tvg-id="ZhenJiangJiaoYuMinSheng" tvg-name="FHD" group-title="地方",镇江教育民生
+http://zjtv-wshls.homecdn.com/live/2aa16.m3u8
+
+#EXTINF:-1 tvg-id="ShangRaoXinWenZongHe" tvg-name="FHD" group-title="地方",上饶新闻综合
+https://hls.quklive.com/live/play-sh-21.quklive.com/1758679893354090.m3u8?auth_key=2074041197-de7f47f4c71546efbd32c81488e7b369-0-e12da583e94c06189c5d3123f72d8270
+
+#EXTINF:-1 tvg-id="ShangRaoJingJiLvYou" tvg-name="FHD" group-title="地方",上饶经济旅游
+https://hls.quklive.com/live/play-sh-21.quklive.com/1758679936307088.m3u8?auth_key=2074041375-f7420661d0514d3ca7f389cb109e9562-0-beb32b269e29632e1e8d831f168de50a
+
+#EXTINF:-1 tvg-id="GanZhouXinWenZongHe" tvg-name="FHD" group-title="地方",赣州新闻综合
+https://p8.vzan.com/slowlive/951727839795873617/live.m3u8?zbid=983533065&tpid=1396076621
+
+#EXTINF:-1 tvg-id="GanZhouJingJiShengHuo" tvg-name="FHD" group-title="地方",赣州经济生活
+https://p8.vzan.com/slowlive/756309254992270892/live.m3u8?zbid=983533065&tpid=421338742
+
+#EXTINF:-1 tvg-id="NanKangZongHePinDao" tvg-name="FHD" group-title="地方",南康综合频道
+https://play-a2.quklive.com/live/1758525653004384.m3u8
+
+#EXTINF:-1 tvg-id="RuiJinZongHePinDao" tvg-name="FHD" group-title="地方",瑞金综合频道
+https://play-a2.quklive.com/live/1760408109205119.m3u8
+
+#EXTINF:-1 tvg-id="XinFengZongHePinDao" tvg-name="FHD" group-title="地方",信丰综合频道
+https://play-a2.quklive.com/live/1761874123034214.m3u8
+
+#EXTINF:-1 tvg-id="YuShanXinWenZongHe" tvg-name="FHD" group-title="地方",玉山新闻综合
+https://play-a2.quklive.com/live/1744269699236128.m3u8
+
+#EXTINF:-1 tvg-id="ChangChunZongHe" tvg-name="FHD" group-title="地方",长春综合
+https://p2hs.vzan.com/slowlive/164981377219303011/live.m3u8
+
+#EXTINF:-1 tvg-id="ChangChunWenLvTiYu" tvg-name="FHD" group-title="地方",长春文旅体育
+https://p2hs.vzan.com/slowlive/899255696274582649/live.m3u8
+
+#EXTINF:-1 tvg-id="ChangChunShiMinShengHuo" tvg-name="FHD" group-title="地方",长春市民生活
+https://p2hs.vzan.com/slowlive/448284006867552616/live.m3u8
+
+#EXTINF:-1 tvg-id="YanBianChaoXianYuZongHe" tvg-name="FHD" group-title="地方",延边朝鲜语综合
+https://srs.iyb983.cn/video/ybtv1/index.m3u8
+
+#EXTINF:-1 tvg-id="YanBianHanYuZongHe" tvg-name="FHD" group-title="地方",延边汉语综合
+https://srs.iyb983.cn/video/ybtv2/index.m3u8
+
+#EXTINF:-1 tvg-id="NeiMengGuMengYu" tvg-name="FHD" group-title="地方",内蒙古蒙语
+http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
+
+#EXTINF:-1 tvg-id="NeiMengGuXinWenZongHe" tvg-name="FHD" group-title="地方",内蒙古新闻综合
+http://play1-qk.nmtv.cn/live/1769652054950003.m3u8
+
+#EXTINF:-1 tvg-id="NeiMengGuWenTiYuLe" tvg-name="FHD" group-title="地方",内蒙古文体娱乐
+http://play1-qk.nmtv.cn/live/1769652136365000.m3u8
+
+#EXTINF:-1 tvg-id="NeiMengGuJingJiShengHuo" tvg-name="FHD" group-title="地方",内蒙古经济生活
+http://play1-qk.nmtv.cn/live/1769652200508020.m3u8
+
+#EXTINF:-1 tvg-id="NeiMengGuShaoErPinDao" tvg-name="FHD" group-title="地方",内蒙古少儿频道
+http://play1-qk.nmtv.cn/live/1769652083789030.m3u8
+
+#EXTINF:-1 tvg-id="NeiMengGuWenHuaPinDao" tvg-name="FHD" group-title="地方",内蒙古文化频道
+http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
+
+#EXTINF:-1 tvg-id="HuHeHaoTeXinWenZongHe" tvg-name="FHD" group-title="地方",呼和浩特新闻综合
+http://play1-qk.nmtv.cn/live/1735545967595013.m3u8
+
+#EXTINF:-1 tvg-id="EErDuoSiXinWenZongHe" tvg-name="FHD" group-title="地方",鄂尔多斯新闻综合
+http://play1-qk.nmtv.cn/live/1735546299241021.m3u8
+
+#EXTINF:-1 tvg-id="BaoTouXinWenZongHe" tvg-name="FHD" group-title="地方",包头新闻综合
+http://play1-qk.nmtv.cn/live/1735546150395017.m3u8
+
+#EXTINF:-1 tvg-id="ChiFengXinWenZongHe" tvg-name="FHD" group-title="地方",赤峰新闻综合
+http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
+
+#EXTINF:-1 tvg-id="XingAnXinWenZongHe" tvg-name="FHD" group-title="地方",兴安新闻综合
+http://play1-qk.nmtv.cn/live/1735546886977046.m3u8
+
+#EXTINF:-1 tvg-id="ALaShanXinWenZongHe" tvg-name="FHD" group-title="地方",阿拉善新闻综合
+http://play1-qk.nmtv.cn/live/1735547046115053.m3u8
+
+#EXTINF:-1 tvg-id="WuLanChaBuXinWenZongHe" tvg-name="FHD" group-title="地方",乌兰察布新闻综合
+http://play1-qk.nmtv.cn/live/1735546836103043.m3u8
+
+#EXTINF:-1 tvg-id="WuHaiXinWenZongHe" tvg-name="FHD" group-title="地方",乌海新闻综合
+http://play1-qk.nmtv.cn/live/1735546358166026.m3u8
+#EXTINF:-1 tvg-id="WuHaiXinWenZongHe" tvg-name="FHD" group-title="地方",乌海新闻综合
+http://live.wuhainews.org.cn/xwzh/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="WuHaiDuShiShengHuo" tvg-name="FHD" group-title="地方",乌海都市生活
+http://live.wuhainews.org.cn/dssh/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="XiLinGuoLeMengYiTao" tvg-name="FHD" group-title="地方",锡林郭勒盟一套
+http://play1-qk.nmtv.cn/live/1735546994821050.m3u8
+
+#EXTINF:-1 tvg-id="XiAnXinWenZongHe" tvg-name="FHD" group-title="地方",西安新闻综合
+https://xatv-yt.xiancity.cn/live/1/index.m3u8
+
+#EXTINF:-1 tvg-id="XiAnDuShiPinDao" tvg-name="FHD" group-title="地方",西安都市频道
+https://xatv-yt.xiancity.cn/live/2/index.m3u8
+
+#EXTINF:-1 tvg-id="XiAnXiJuYingShi" tvg-name="FHD" group-title="地方",西安戏剧影视
+https://xatv-yt.xiancity.cn/live/4/index.m3u8
+
+#EXTINF:-1 tvg-id="XiAnSiLuPinDao" tvg-name="FHD" group-title="地方",西安丝路频道
+https://xatv-yt.xiancity.cn/live/5/index.m3u8
+
+#EXTINF:-1 tvg-id="XiAnYiDongDianShi" tvg-name="FHD" group-title="地方",西安移动电视
+https://xatv-yt.xiancity.cn/live/7/index.m3u8
+
+#EXTINF:-1 tvg-id="XianYangZongHePinDao" tvg-name="FHD" group-title="地方",咸阳综合频道
+https://player24.juyun.tv/camera/157309154.m3u8?auth_key=1733564583784-0-0-92f976b779ce12608d89bd13b72cfe9d
+
+#EXTINF:-1 tvg-id="YanTaiXinWenZongHe" tvg-name="FHD" group-title="地方",烟台新闻综合
+http://live.yantaitv.cn/live/212803c257394d429606a0815d20e3ce/710c510f5a5441cb8fc062e2dd3e1a76.m3u8
+
+#EXTINF:-1 tvg-id="ChongMingDianShiTai" tvg-name="FHD" group-title="地方",崇明电视台
+https://p2txnj.njyqkj0ksyz.cc/slowlive/618839028840202594/live.m3u8?zbid=279676481&tpid=158969617
+
+#EXTINF:-1 tvg-id="JinChengXinWen" tvg-name="FHD" group-title="地方",晋城新闻
+http://live.jinnews.com.cn/xwzh/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="JinChengWenHuaShengHuo" tvg-name="FHD" group-title="地方",晋城文化生活
+http://live.jinnews.com.cn/ggpd/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="GuangAnXinWenZongHe" tvg-name="FHD" group-title="地方",广安新闻综合
+http://live1.gatv.com.cn:85/live/XWZH.m3u8
+
+#EXTINF:-1 tvg-id="GuangAnWenLvXiangCun" tvg-name="FHD" group-title="地方",广安文旅乡村
+http://live1.gatv.com.cn:85/live/GGPD.m3u8
+
+#EXTINF:-1 tvg-id="YunLianZongHePinDao" tvg-name="FHD" group-title="地方",筠连综合频道
+https://play.dameijunlian.cn/live/10004131.m3u8?auth_key=1783733887-0-0-a1440d3435267d785dcbbe1629a42558
+
+#EXTINF:-1 tvg-id="XuZhouZongHePinDao" tvg-name="FHD" group-title="地方",叙州综合频道
+http://miku-hls.xzcmw.net/jdh-live-miku/112703-374.m3u8
+
+#EXTINF:-1 tvg-id="DaZhuXinWenZongHe" tvg-name="FHD" group-title="地方",大竹新闻综合
+https://lmt.dazhutv.cn/live1/live1.m3u8
+
+#EXTINF:-1 tvg-id="ShenFangXinWenPinDao" tvg-name="FHD" group-title="地方",什邡新闻频道
+https://live.sfcmc.cn:85/live/zhpd.m3u8
+
+#EXTINF:-1 tvg-id="HeiShuiXinWenZongHe" tvg-name="FHD" group-title="地方",黑水新闻综合
+http://live.schstv.com:90/live/xwzh.m3u8
+
+#EXTINF:-1 tvg-id="QingChuanXinWenZongHe" tvg-name="FHD" group-title="地方",青川新闻综合
+http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
+
+#EXTINF:-1 tvg-id="WangCangXinWenZongHe" tvg-name="FHD" group-title="地方",旺苍新闻综合
+http://channel.wcrmt.cn/nmip-media/channellive/channel105268/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ZhaoHuaZongHePinDao" tvg-name="FHD" group-title="地方",昭化综合频道
+http://live.zhgbtv.cn:3100/hlsram/live0/index.m3u8
+
+#EXTINF:-1 tvg-id="HongYaXinWenZongHe" tvg-name="FHD" group-title="地方",洪雅新闻综合
+https://dg1sy-livehls.migucloud.com/live/TIMV9AKA_C0/playlist.m3u8
+
+#EXTINF:-1 tvg-id="QingShenZongHePinDao" tvg-name="FHD" group-title="地方",青神综合频道
+http://lmt.scqstv.cn/live1/live1.m3u8
+
+#EXTINF:-1 tvg-id="RenShouZongHePinDao" tvg-name="FHD" group-title="地方",仁寿综合频道
+https://play.scrstv.com.cn/TV/xwzh.m3u8?auth_key=1724660870-0-0-a245e661caf0188f84e8e486754a80ce
+
+#EXTINF:-1 tvg-id="LeZhiZongHePinDao" tvg-name="FHD" group-title="地方",乐至综合频道
+http://175.155.106.72:89/live1/live1.m3u8
+
+#EXTINF:-1 tvg-id="LeiBoZongHePinDao" tvg-name="FHD" group-title="地方",雷波综合频道
+https://lbplay.lbxww.gov.cn/Leiboshijie/Leiboshijie.m3u8?auth_key=1702544056-0-0-48584d0e0ebae2ea300c95882210f3ba
+
+#EXTINF:-1 tvg-id="XiChangZongHePinDao" tvg-name="FHD" group-title="地方",西昌综合频道
+http://xcfb.screx.com.cn:18085/hlsnew1/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ShiMianZongHePinDao" tvg-name="FHD" group-title="地方",石棉综合频道
+https://m3u8channel-sm.yunxya.com/nmip-media/channellive/channel100420/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JiaJiangXinWenZongHe" tvg-name="FHD" group-title="地方",夹江新闻综合
+http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JingYanZongHePinDao" tvg-name="FHD" group-title="地方",井研综合频道
+http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JinKouHeZongHePinDao" tvg-name="FHD" group-title="地方",金口河综合频道
+http://pili-live-hls.227.i2863.com/i2863-227/live_227_687291.m3u8
+
+#EXTINF:-1 tvg-id="LuXianXinWenZongHe" tvg-name="FHD" group-title="地方",泸县新闻综合
+http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HuaYingZongHePinDao" tvg-name="FHD" group-title="地方",华蓥综合频道
+http://218.89.61.237:83/live/xwzh.m3u8
+
+#EXTINF:-1 tvg-id="BinHaiXinWen" tvg-name="FHD" group-title="地方",滨海新闻
+http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BinHaiZongYi" tvg-name="FHD" group-title="地方",滨海综艺
+http://traffic.jbh.tjbh.com/live/bhtv20/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BaYinGuoLengZhouZongHe" tvg-name="FHD" group-title="地方",巴音郭楞州综合
+https://tvout.loulannews.com/bztv/1.m3u8?auth_key=1776679135-0-0-4ecf6a96e21b085b7c9ff97e7f07f9d1
+
+#EXTINF:-1 tvg-id="BaYinGuoLengZhouMengYu" tvg-name="FHD" group-title="地方",巴音郭楞州蒙语
+https://tvout.loulannews.com/bztv/2.m3u8?auth_key=1776679180-0-0-dd777b72a7ed5965e073fb59db4d40fb
+
+#EXTINF:-1 tvg-id="BaYinGuoLengZhouWeiWuErYu" tvg-name="FHD" group-title="地方",巴音郭楞州维吾尔语
+https://tvout.loulannews.com/bztv/3.m3u8?auth_key=1776679198-0-0-20cb76ede5873f9cc8164f6dc7ae1817
+
+#EXTINF:-1 tvg-id="BaYinGuoLengZhouJiaoYu" tvg-name="FHD" group-title="地方",巴音郭楞州教育
+https://tvout.loulannews.com/bztv/4.m3u8?auth_key=1776679213-0-0-555047a122363c702a7fadbe494fdb0a
+
+#EXTINF:-1 tvg-id="BuErJinHanYuZongHe" tvg-name="FHD" group-title="地方",布尔津汉语综合
+https://st-video.xjmty.com/fs/livedit/6fc961a3e0f06313/c9338510613c6394.m3u8
+
+#EXTINF:-1 tvg-id="ZheJiangXinWen" tvg-name="FHD" group-title="地方",浙江新闻
+https://sdxflive-pc.wasu.cn/sdxf/zhejianggonggongxinwen.m3u8?auth_key=1685203743804-0-0-690ae1cb22bc01f7dba833919ea5a9c1
+
+#EXTINF:-1 tvg-id="HangZhouZongHe" tvg-name="FHD" group-title="地方",杭州综合
+https://play.htv-1.com/tv/htv1.m3u8
+#EXTINF:-1 tvg-id="HangZhouZongHe" tvg-name="FHD" group-title="地方",杭州综合
+https://l.cztvcloud.com/channels/lantian/sxchannel01/1080p.m3u8
+
+#EXTINF:-1 tvg-id="ShaoXingXinWenZongHe" tvg-name="FHD" group-title="地方",绍兴新闻综合
+https://l.cztvcloud.com/channels/lantian/sxchannel04/1080p.m3u8
+
+#EXTINF:-1 tvg-id="TaiZhouXinWenZongHe" tvg-name="FHD" group-title="地方",台州新闻综合
+https://l.cztvcloud.com/channels/lantian/sxchannel10/1080p.m3u8
+
+#EXTINF:-1 tvg-id="JinHuaXinWenZongHe" tvg-name="FHD" group-title="地方",金华新闻综合
+https://l.cztvcloud.com/channels/lantian/sxchannel07/1080p.m3u8
+
+#EXTINF:-1 tvg-id="JiaXingXinWenZongHe" tvg-name="FHD" group-title="地方",嘉兴新闻综合
+https://l.cztvcloud.com/channels/lantian/sxchannel06/1080p.m3u8
+
+#EXTINF:-1 tvg-id="WenZhouXinWenZongHe" tvg-name="FHD" group-title="地方",温州新闻综合
+https://l.cztvcloud.com/channels/lantian/sxchannel03/1080p.m3u8
+
+#EXTINF:-1 tvg-id="JiaShanXinWenZongHe" tvg-name="FHD" group-title="地方",嘉善新闻综合
+https://p2hs.vzan.com/slowlive/633251673265558519/live.m3u8
+
+#EXTINF:-1 tvg-id="YuHangZongHePinDao" tvg-name="FHD" group-title="地方",余杭综合频道
+https://29371.hlsplay.aodianyun.com/lms_29371/slow_channel_master_seat_1445826801.m3u8?auth_key=3300411293-0-0-273f15e1d217965ba192be222ea38b2d&extra_key=V8uEmh_EXr1eVHhCsqQdCb2KQpy3kbF4Lfrf1S8rAZfBbea83rMZ6uqfZL74iDr9sfX_YL2E_25HrvU_mbtZh3ifdtd3R0IP_tWpoeTaMP3EUgp-m3whWwmoBhHzmq7QlJkExjuwjfwj_lLUpyUtp6oiMrocqaUoGIgnjsNh9WM
+
+#EXTINF:-1 tvg-id="YuHangWeiLaiEPinDao" tvg-name="FHD" group-title="地方",余杭未来E频道
+http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
+
+#EXTINF:-1 tvg-id="ZhuJiXinWenZongHe" tvg-name="FHD" group-title="地方",诸暨新闻综合
+http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
+
+#EXTINF:-1 tvg-id="ShangYuXinWenZongHe" tvg-name="FHD" group-title="地方",上虞新闻综合
+http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
+
+#EXTINF:-1 tvg-id="ShangYuXinShangDou" tvg-name="FHD" group-title="地方",上虞新商都
+http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
+
+#EXTINF:-1 tvg-id="XinChangXinWenZongHe" tvg-name="FHD" group-title="地方",新昌新闻综合
+http://42483.hlsplay.aodianyun.com/tv_radio_42483/tv_channel_1361.m3u8?auth_key=4822776050-0-0-4962c7b74dc899703bfbba3439ce0fe2&extra_key=2vtD8BdG6zU_tdWMbQ3NhQgb0T-EUej6APZOEIIFMIXy-Qo8suohFB31MQ8Yfs4NbDBbjUuK1dm9poPK9TNHJYi1LmeV9yFZW7PGDnAVdPRc8Bfn3G_z-YHOF4oWZDkwlpDzJEnv0XpVyYEvaYWovw2FApRPUzlQ8OMBCXApCo07Yd3A2mNI9LAy51E0B4zV
+
+#EXTINF:-1 tvg-id="XinChangShengHuoPinDao" tvg-name="FHD" group-title="地方",新昌生活频道
+http://42483.hlsplay.aodianyun.com/tv_radio_42483/tv_channel_1362.m3u8?auth_key=4822775993-0-0-794137d1fe5386cd0af9187b847cdb58&extra_key=Zw98aic2180l9sU6iuh1EbAqdAAz9gnUojG4L1fD4inb17oCEPJU8LKWHJMVnjSVvZCDWJWlTASDNHf4AwEwMgG7Hzu5Y8ACGNRWAmdee6QRIdkXaXQYT4PlpCPyYAHgImjNza-jVrNAg93in556ZH8TXnKE0bIdsa-7XL88cRGKlFEYbgMPXxuXodDQQ5je
+
+#EXTINF:-1 tvg-id="RuiAnXinWenZongHe" tvg-name="FHD" group-title="地方",瑞安新闻综合
+http://play-sh-21.quklive.com/live/1681269183807252.m3u8?auth_key=2033114999-67ff99bfbe1b4577b013750618ffce6b-0-454401c27452e83159ca9466ef742db2
+
+#EXTINF:-1 tvg-id="ChangXingXinWenZongHe" tvg-name="FHD" group-title="地方",长兴新闻综合
+http://play-a11.quklive.com/live/1689126294179076.m3u8
+
+#EXTINF:-1 tvg-id="XiangShanXinWenZongHe" tvg-name="FHD" group-title="地方",象山新闻综合
+http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
+
+#EXTINF:-1 tvg-id="JiangShanDianShiTai" tvg-name="FHD" group-title="地方",江山电视台
+http://play-sh13.quklive.com/live/1623117710666335.m3u8?auth_key=2027320874-f4ab7bf26c7f450398f90acd51fbe541-0-b9952255f66849bc8e7afaa8e6865488
+
+#EXTINF:-1 tvg-id="QuJiangXinWenZongHe" tvg-name="FHD" group-title="地方",衢江新闻综合
+http://play-sh13.quklive.com/live/1700720505174325.m3u8?auth_key=2027466026-7724b0f948044faa9f0b8d0ecfc275fc-0-dfc23fb7449b475a18a52dc4b796516e
+#EXTINF:-1 tvg-id="QuJiangXinWenZongHe" tvg-name="FHD" group-title="地方",衢江新闻综合
+http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8
+
+#EXTINF:-1 tvg-id="LongQuanXinWenZongHe" tvg-name="FHD" group-title="地方",龙泉新闻综合
+http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8
+
+#EXTINF:-1 tvg-id="SongYangZongHePinDao" tvg-name="FHD" group-title="地方",松阳综合频道
+http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
+
+#EXTINF:-1 tvg-id="QingTianDianShiTai" tvg-name="FHD" group-title="地方",青田电视台
+http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
+
+#EXTINF:-1 tvg-id="AnQingXinWenZongHe" tvg-name="HD" group-title="地方",安庆新闻综合
+https://aq-live.media.xinhuamm.net/r/252b77197b104e1aa2456481204fb656.m3u8?auth_key=2341308330-0-0-4e8ffbdb0c0dcfab23e1b8962730f59d
+
+#EXTINF:-1 tvg-id="AnQingJingJiShengHuo" tvg-name="HD" group-title="地方",安庆经济生活
+https://aq-live.media.xinhuamm.net/r/ed093a3514bd4174b1dbd5af8a8e0a9c.m3u8?auth_key=2341308528-0-0-1d8df1d541b495f33875e247c9300fc1
+
+#EXTINF:-1 tvg-id="WangJiangHuangMeiXi" tvg-name="HD" group-title="地方",望江黄梅戏
+https://gnhls.qingmei.tv/live/hmxpd.m3u8?volcTime=1804666907&volcSecret=ef138b32a3fff323dc6b6cef3c9078ca
+
+#EXTINF:-1 tvg-id="GanSuKeJiaoPinDao" tvg-name="HD" group-title="地方",甘肃科教频道
+https://live.gstv.com.cn/live/8lr1gvm.m3u8
+
+#EXTINF:-1 tvg-id="GanSuGongGongYingJi" tvg-name="HD" group-title="地方",甘肃公共应急
+https://live.gstv.com.cn/live/c6gljof.m3u8
+
+#EXTINF:-1 tvg-id="GanSuWenHuaYingShi" tvg-name="HD" group-title="地方",甘肃文化影视
+https://live.gstv.com.cn/live/lg2va3a.m3u8
+
+#EXTINF:-1 tvg-id="GanSuYiDongDianShi" tvg-name="HD" group-title="地方",甘肃移动电视
+https://live.gstv.com.cn/live/j6od116.m3u8
+
+#EXTINF:-1 tvg-id="PingChuanZongHePinDao" tvg-name="HD" group-title="地方",平川综合频道
+http://play.kankanlive.com/live/1756258234024340.m3u8
+
+#EXTINF:-1 tvg-id="XiFengZongHePinDao" tvg-name="HD" group-title="地方",西峰综合频道
+http://play.kankanlive.com/live/1683944827526991.m3u8
+
+#EXTINF:-1 tvg-id="NanNingXinWenZongHe" tvg-name="HD" group-title="地方",南宁新闻综合
+http://hls.nntv.cn/nnlive/XWZH_24.m3u8
+
+#EXTINF:-1 tvg-id="NanNingYingShiYuLe" tvg-name="HD" group-title="地方",南宁影视娱乐
+http://hls.nntv.cn/nnlive/YSYL_244.m3u8
+
+#EXTINF:-1 tvg-id="NanNingWenLvShengHuo" tvg-name="HD" group-title="地方",南宁文旅生活
+http://hls.nntv.cn/nnlive/WLSH_24.m3u8
+
+#EXTINF:-1 tvg-id="ZhengZhouJiaoYuPinDao" tvg-name="HD" group-title="地方",郑州教育频道
+https://livezzutv.chinamcache.com/zb02/zb02.m3u8?auth_key=1694413413-0-0-fdccf5824fa42b4a2e285f73e7d2d12b
+
+#EXTINF:-1 tvg-id="PingDingShanJiaoYu" tvg-name="HD" group-title="地方",平顶山教育
+http://219.150.204.175:81/hls/live1.m3u8
+
+#EXTINF:-1 tvg-id="EnShiZongHe" tvg-name="HD" group-title="地方",恩施综合
+https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_3724.m3u8?auth_key=3343948639-0-0-2013033e7387b223462cf589f42165be&extra_key=4dFR5nbE7e2wlPVt9fGW3I9dMs_6vOMmMulksfXRVMRZ3McWXFl1B_KcjKTbOtI9v7tGfC2nyigdP5WWERhRbM_nvplj2wnihrjeodS3JaBXawhq5XkOojpCQYLTbZhvBqhEhsWBDE8UyWGd-NcD3diruTU0EWem6iYqOFvYAhE
+
+#EXTINF:-1 tvg-id="EnShiWenLv" tvg-name="HD" group-title="地方",恩施文旅
+https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_1811.m3u8?auth_key=4857760464-0-0-ecabcbf26d39dc20cde584db2fa2a053&extra_key=D1dJezG95YTkYytoe8tr2Qhf-jhFFJmJpij9JNzLnfjYgxE5Q69rjZT1b2VrOxeb2zvhRo107e0Ze_h5agVjcLhNxl4RzjBShtdz-pQKUqaNbHnJMUJaS637QCoHNkKlJAb5i0lkR8MlxmIB6LIGojFm8kqvpZp_pI7SG10olDg
+#EXTINF:-1 tvg-id="EnShiWenLv" tvg-name="HD" group-title="地方",恩施文旅
+https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_1811.m3u8?auth_key=3343948687-0-0-a1e48ec225259156b66eea5dce5bc3fb&extra_key=RFAvTUdY0x9125_usYJ57eFvkeVUSUFDlwAwiUGuQ0_e9ewepOZ-_CXQetNPWKAhh_tMI0apwRNeR0TAa55zc8_RtKR5m1qPdUvf2R6OZhk5H8Tmf32OjXu11w3LCYf9_M4tQX7B5rx3mO4vAmLkrOUd1ALVJE3q-6Dop8U_9lo
+#EXTINF:-1 tvg-id="EnShiWenLv" tvg-name="HD" group-title="地方",恩施文旅
+https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_1811.m3u8?auth_key=3319694126-0-0-1ba863f6b32d03b00e53bd9ec9d9df5d&extra_key=wAQ9vlCHeL4fzuS3VjIlG2QJKgNspzImYTSsqRkepGDZZXn6UrGPU5kHyU7VOGAGcL13G9UT61GYPrlBgj7-SDOEE_ASvl968tOCgOiZgNlhxgba89zK3AuKiTxpo7LTKXpwh5eNw_LobzUelMLOUg
+
+#EXTINF:-1 tvg-id="SuZhouWenHuaShengHuo" tvg-name="HD" group-title="地方",苏州文化生活
+https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
+
+#EXTINF:-1 tvg-id="SuZhouDianYingYuLeXinXi" tvg-name="HD" group-title="地方",苏州电影娱乐信息
+https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
+
+#EXTINF:-1 tvg-id="SuZhouShengHuoZiXun" tvg-name="HD" group-title="地方",苏州生活资讯
+https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
+
+#EXTINF:-1 tvg-id="ZhangJiaGangMinShengPinDao" tvg-name="HD" group-title="地方",张家港民生频道
+http://3gvod.zjgonline.com.cn:1935/live/_definst_/shehuishenghuo_app/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="LiYangXinWenZongHe" tvg-name="HD" group-title="地方",溧阳新闻综合
+http://tvlive.cxzly.com/live/tv.m3u8
+
+#EXTINF:-1 tvg-id="JingJiangXinWenZongHe" tvg-name="HD" group-title="地方",靖江新闻综合
+http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JingDeZhenZongHe" tvg-name="HD" group-title="地方",景德镇综合
+https://play-sh.quklive.com/live/1784769813731138.m3u8
+
+#EXTINF:-1 tvg-id="TongHuaXinWen" tvg-name="HD" group-title="地方",通化新闻
+http://stream2.jlntv.cn/tonghua1/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="YanTaiGongGongPinDao" tvg-name="HD" group-title="地方",烟台公共频道
+http://live.yantaitv.cn/live/412a6764092149faa58f80a0fd8004e9/22bbe85c960145dc95fc25e699d0fb3a-1.m3u8
+
+#EXTINF:-1 tvg-id="HeZeXinWenZongHe" tvg-name="HD" group-title="地方",菏泽新闻综合
+http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8
+
+#EXTINF:-1 tvg-id="GuangAnXinWenZongHe" tvg-name="HD" group-title="地方",广安新闻综合
+http://live1.gatv.com.cn:85/live/XWZH_HD.m3u8
+
+#EXTINF:-1 tvg-id="ChongZhouZongHePinDao" tvg-name="HD" group-title="地方",崇州综合频道
+https://livesec.mudu.tv/watch/x6h90s.m3u8?auth_key=1718591057-413387-0-d86b69d055411656b69ef6be0fc89497
+
+#EXTINF:-1 tvg-id="ChengDuGaoXinDianShi" tvg-name="HD" group-title="地方",成都高新电视
+https://livepgc.chinamcache.com/pgc/d849e3b837e34409b46124c267a8a1cf.m3u8?auth_key=1719565624-0-0-c80453df5f2edc88776ce766e497b52b
+
+#EXTINF:-1 tvg-id="JinTangDianShiTai" tvg-name="HD" group-title="地方",金堂电视台
+http://live.jtxwzx.com.cn/jtdst/hd/live.m3u8
+#EXTINF:-1 tvg-id="JinTangDianShiTai" tvg-name="HD" group-title="地方",金堂电视台
+http://p8.vzan.com/slowlive/188010566442385577/live.m3u8
+
+#EXTINF:-1 tvg-id="GongXianZongHePinDao" tvg-name="HD" group-title="地方",珙县综合频道
+http://m3u8.chuanqigongxian.cn/nmip-media/channellive/channel100449/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NanXiZongHePinDao" tvg-name="HD" group-title="地方",南溪综合频道
+https://p2hs.vzan.com/slowlive/371673471833525863/live.m3u8
+
+#EXTINF:-1 tvg-id="QuXianXinWenZongHe" tvg-name="HD" group-title="地方",渠县新闻综合
+http://183.222.248.153:81/hls/cfp2p8m3.m3u8
+
+#EXTINF:-1 tvg-id="LangZhongZongHePinDao" tvg-name="HD" group-title="地方",阆中综合频道
+https://p2hs.vzan.com/slowlive/798833473879633259/live.m3u8
+
+#EXTINF:-1 tvg-id="YiLongZongHePinDao" tvg-name="HD" group-title="地方",仪陇综合频道
+https://live.yilongnews.com/live/ylzhpd.m3u8?auth_key=1741134122-0-0-fbf8d764c05b0a2547234f0f9f64e4b6
+
+#EXTINF:-1 tvg-id="RongXianZongHePinDao" tvg-name="HD" group-title="地方",荣县综合频道
+https://play.rongxianwang.net/ydrx/rongxianlive.m3u8?auth_key=1715846517-0-0-69728c58ca3d40f9331a8cf77d985e93
+
+#EXTINF:-1 tvg-id="HuiDongZongHePinDao" tvg-name="HD" group-title="地方",会东综合频道
+http://exfile.schdxww.com/nmip-media/channellive/channel100055/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HanYuanZongHePinDao" tvg-name="HD" group-title="地方",汉源综合频道
+https://m3u8channel-hy.yunxya.com/nmip-media/channellive/channel104355/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TianQuanXinWenPinDao" tvg-name="HD" group-title="地方",天全新闻频道
+https://m3u8channel-tq.yunxya.com/nmip-media/channellive/channel100634/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HongHeZhouXinWenZongHe" tvg-name="HD" group-title="地方",红河州新闻综合
+https://live.hh.cn/hhtv1/index.m3u8
+
+#EXTINF:-1 tvg-id="ShaoXingXinWenZongHe" tvg-name="HD" group-title="地方",绍兴新闻综合
+http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8
+
+#EXTINF:-1 tvg-id="ShaoXingGongGongPinDao" tvg-name="HD" group-title="地方",绍兴公共频道
+http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8
+
+#EXTINF:-1 tvg-id="ShaoXingWenHuaYingShi" tvg-name="HD" group-title="地方",绍兴文化影视
+http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8
+
+#EXTINF:-1 tvg-id="HuZhouXinWenZongHe" tvg-name="HD" group-title="地方",湖州新闻综合
+http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865
+
+#EXTINF:-1 tvg-id="HuZhouGongGongMinSheng" tvg-name="HD" group-title="地方",湖州公共民生
+http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
+
+#EXTINF:-1 tvg-id="HuZhouWenHuaYuLe" tvg-name="HD" group-title="地方",湖州文化娱乐
+http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887
+
+#EXTINF:-1 tvg-id="WenZhouXinWenZongHe" tvg-name="HD" group-title="地方",温州新闻综合
+http://play-qk.wzrb.com.cn/live/1728463192330572.m3u8?auth_key=2044351793-fa66d1d33e3d426ca3dccb94845595d7-0-4bc36ce83dfac0c77ddd501ffe397bcc
+
+#EXTINF:-1 tvg-id="DongYangXinWenZongHe" tvg-name="HD" group-title="地方",东阳新闻综合
+http://play-sh13.quklive.com/live/1681113308206040.m3u8?auth_key=2028413158-ad2723c5e94045f393c4ccc595b573f9-0-c75b8d81f4470e67519c154e85115a4e
+
+#EXTINF:-1 tvg-id="HaiNingXinWenZongHe" tvg-name="HD" group-title="地方",海宁新闻综合
+https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
+
+#EXTINF:-1 tvg-id="PingHuXinWenZongHe" tvg-name="HD" group-title="地方",平湖新闻综合
+http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8
+
+#EXTINF:-1 tvg-id="XiaoShanXinWenZongHe" tvg-name="HD" group-title="地方",萧山新闻综合
+http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
+#EXTINF:-1 tvg-id="XiaoShanXinWenZongHe" tvg-name="HD" group-title="地方",萧山新闻综合
+http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
+
+#EXTINF:-1 tvg-id="TongLuZongHePinDao" tvg-name="HD" group-title="地方",桐庐综合频道
+https://31666.hlsplay.aodianyun.com/tv_radio_31666/tv_channel_3566.m3u8?auth_key=4867613167-0-0-7e4d136d59c046f779f0c50461de5fe5&extra_key=ZsnRdSSZsd_55ssIU7GXV9vL2bVgmdCUfbd0zhEWRYtF1fIJa_P34oEH8HVCgRtNY3GLWcIgRP1lO0kocw3d7cCCfJYKu980fDypjkFzkHzqrB4amtUEsglZvsGvzYzoDZyioKwM9H2EUg0PFXBSWFJ1WyLLQNoQey-Q6kSGklw
+
+#EXTINF:-1 tvg-id="DongTouZongHePinDao" tvg-name="HD" group-title="地方",洞头综合频道
+https://hls.quklive.com/live/play-sh-21.quklive.com/1735612228127376.m3u8?auth_key=2076143235-cf7ae587445f46709dd7d598fb94b9d3-0-64f257e587fc4d964d6041ce4811ae14
+
+#EXTINF:-1 tvg-id="KeQiaoXinWenZongHe" tvg-name="HD" group-title="地方",柯桥新闻综合
+https://play-a2.quklive.com/live/1640945211435051.m3u8
+
+#EXTINF:-1 tvg-id="XiangShanXinWenZongHe" tvg-name="HD" group-title="地方",象山新闻综合
+http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
+
+#EXTINF:-1 tvg-id="LongYouXinWenZongHe" tvg-name="HD" group-title="地方",龙游新闻综合
+http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
+
+#EXTINF:-1 tvg-id="LongYouShengHuoYuLe" tvg-name="HD" group-title="地方",龙游生活娱乐
+http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
+
+#EXTINF:-1 tvg-id="JinYunZongHePinDao" tvg-name="HD" group-title="地方",缙云综合频道
+http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
+
+#EXTINF:-1 tvg-id="YunHeXinWenZongHe" tvg-name="HD" group-title="地方",云和新闻综合
+http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
+
+#EXTINF:-1 tvg-id="LingBiZongHePinDao" tvg-name="SD" group-title="地方",灵璧综合频道
+http://live.cms.anhuinews.com/video/s10003-lbtv/index.m3u8
+
+#EXTINF:-1 tvg-id="ZhongGuoGuoJiJiaoYu1" tvg-name="SD" group-title="地方",中国国际教育1
+http://play.cec-tv.com.cn/channel/cec-tv1.m3u8
+
+#EXTINF:-1 tvg-id="ZhongGuoGuoJiJiaoYu2" tvg-name="SD" group-title="地方",中国国际教育2
+http://play.cec-tv.com.cn/channel/cec-tv2.m3u8
+
+#EXTINF:-1 tvg-id="ZhongGuoGuoJiJiaoYu3" tvg-name="SD" group-title="地方",中国国际教育3
+http://play.cec-tv.com.cn/channel/cec-tv3.m3u8
+
+#EXTINF:-1 tvg-id="ZhongGuoGuoJiJiaoYu4" tvg-name="SD" group-title="地方",中国国际教育4
+http://play.cec-tv.com.cn/channel/cec-tv4.m3u8
+
+#EXTINF:-1 tvg-id="GanSuShaoErPinDao" tvg-name="SD" group-title="地方",甘肃少儿频道
+https://live.gstv.com.cn/live/456r6be.m3u8
+
+#EXTINF:-1 tvg-id="JiaYuGuanZongHe" tvg-name="SD" group-title="地方",嘉峪关综合
+http://play.kankanlive.com/live/1754465670263218.m3u8
+
+#EXTINF:-1 tvg-id="DouAnZongHe" tvg-name="SD" group-title="地方",都安综合
+https://rtmp.gdlive.gdmain.com/live/lgo97185.m3u8
+
+#EXTINF:-1 tvg-id="NaPoZongHe" tvg-name="SD" group-title="地方",那坡综合
+https://lives.myun.tv/live/ljkp2890.m3u8
+
+#EXTINF:-1 tvg-id="JiaYuXinWenZongHe" tvg-name="SD" group-title="地方",嘉鱼新闻综合
+https://jiayu-live21.cjyun.org/10131/s10131-jyzh.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-90997969c48171e39b738519231accac
+
+#EXTINF:-1 tvg-id="JiangXiaXinWenZongHe" tvg-name="SD" group-title="地方",江夏新闻综合
+http://59.175.226.142:280/gb28181/xwzh.m3u8
+
+#EXTINF:-1 tvg-id="SuZhouXinWenZongHe" tvg-name="SD" group-title="地方",苏州新闻综合
+http://36.137.190.15:5021/live_hls/1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuZhouSheHuiJingJi" tvg-name="SD" group-title="地方",苏州社会经济
+http://36.137.190.15:5021/live_hls/2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuZhouWenHuaShengHuo" tvg-name="SD" group-title="地方",苏州文化生活
+http://36.137.190.15:5021/live_hls/3/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuZhouShengHuoZiXun" tvg-name="SD" group-title="地方",苏州生活资讯
+http://36.137.190.15:5021/live_hls/4/playlist.m3u8
+
+#EXTINF:-1 tvg-id="WuXiYiDongDianShi" tvg-name="SD" group-title="地方",无锡移动电视
+http://m.m3u8.wifiwx.com/live/wifiwx-494.m3u8
+
+#EXTINF:-1 tvg-id="PiZhouZongHePinDao" tvg-name="SD" group-title="地方",邳州综合频道
+https://liveplus.pznews.com/pzzhpd/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="JuRongXinWenZongHe" tvg-name="SD" group-title="地方",句容新闻综合
+http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JuRongShengHuoPinDao" tvg-name="SD" group-title="地方",句容生活频道
+http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8
+
+#EXTINF:-1 tvg-id="YiChunZongHePinDao" tvg-name="SD" group-title="地方",宜春综合频道
+https://live-yc.newsyc.com/wetef/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="YiChunGongGongPinDao" tvg-name="SD" group-title="地方",宜春公共频道
+https://live-yc.newsyc.com/two/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="LeAnZongHePinDao" tvg-name="SD" group-title="地方",乐安综合频道
+https://play-a2.quklive.com/live/1752744744088073.m3u8
+
+#EXTINF:-1 tvg-id="ChangChunZongHe" tvg-name="SD" group-title="地方",长春综合
+http://stream2.jlntv.cn/jlcc/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="JiLinShiXinWenZongHe" tvg-name="SD" group-title="地方",吉林市新闻综合
+http://stream2.jlntv.cn/jilin1/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="SiPingXinWenZongHe" tvg-name="SD" group-title="地方",四平新闻综合
+http://stream2.jlntv.cn/sptv/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="LiaoYuanXinWenZongHe" tvg-name="SD" group-title="地方",辽源新闻综合
+http://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="BaiShanXinWenZongHe" tvg-name="SD" group-title="地方",白山新闻综合
+https://stream2.jlntv.cn/baishan1/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="BaiShanLvYouShengHuo" tvg-name="SD" group-title="地方",白山旅游生活
+http://stream8.jlntv.cn/baishan2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SongYuanXinWenZongHe" tvg-name="SD" group-title="地方",松原新闻综合
+http://stream2.jlntv.cn/sytv/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="BaiChengXinWenZongHe" tvg-name="SD" group-title="地方",白城新闻综合
+http://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="DeHuiZongHe" tvg-name="SD" group-title="地方",德惠综合
+http://stream11.jlntv.cn/dehuitv/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="JiuTaiZongHe" tvg-name="SD" group-title="地方",九台综合
+http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="NongAnXinWenZongHe" tvg-name="SD" group-title="地方",农安新闻综合
+http://stream2.jlntv.cn/naxw/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="ShuangYangZongHe" tvg-name="SD" group-title="地方",双阳综合
+http://stream11.jlntv.cn/shuangyang/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="YuShuZongHePinDao" tvg-name="SD" group-title="地方",榆树综合频道
+http://stream11.jlntv.cn/yushuds/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="ZhenLaiZongHePinDao" tvg-name="SD" group-title="地方",镇赉综合频道
+http://stream6.jlntv.cn/zl/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JiangYuanZongHePinDao" tvg-name="SD" group-title="地方",江源综合频道
+http://stream10.jlntv.cn/jiangyuantv/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="JingYuZongHePinDao" tvg-name="SD" group-title="地方",靖宇综合频道
+http://stream8.jlntv.cn/jytv/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="LinJiangZongHePinDao" tvg-name="SD" group-title="地方",临江综合频道
+http://stream8.jlntv.cn/linjiang/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DunHuaYiTao" tvg-name="SD" group-title="地方",敦化一套
+http://stream8.jlntv.cn/dhtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HuiChunXinWenZongHe" tvg-name="SD" group-title="地方",珲春新闻综合
+http://stream8.jlntv.cn/hctv/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="LongJingZongHe" tvg-name="SD" group-title="地方",龙井综合
+http://stream8.jlntv.cn/ljtv/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="GongZhuLingZongHe" tvg-name="SD" group-title="地方",公主岭综合
+http://stream5.jlntv.cn/gzl/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="DaAnXinWenZongHe" tvg-name="SD" group-title="地方",大安新闻综合
+http://stream6.jlntv.cn/da/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TaoNanXinWenZongHe" tvg-name="SD" group-title="地方",洮南新闻综合
+http://stream5.jlntv.cn/tn/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TongYuZongHe" tvg-name="SD" group-title="地方",通榆综合
+http://stream6.jlntv.cn/ty/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HuaDianZongHe" tvg-name="SD" group-title="地方",桦甸综合
+http://stream10.jlntv.cn/huadian/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="PanShiZongHe" tvg-name="SD" group-title="地方",磐石综合
+http://stream5.jlntv.cn/ps/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="ShuLanXinWenZongHe" tvg-name="SD" group-title="地方",舒兰新闻综合
+http://stream8.jlntv.cn/shulan/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="YongJiZongHePinDao" tvg-name="SD" group-title="地方",永吉综合频道
+http://stream10.jlntv.cn/yongji/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="DongFengZongHe" tvg-name="SD" group-title="地方",东丰综合
+http://stream5.jlntv.cn/df/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="DongLiaoZongHe" tvg-name="SD" group-title="地方",东辽综合
+http://stream5.jlntv.cn/dl/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="LiShuZongHe" tvg-name="SD" group-title="地方",梨树综合
+http://stream6.jlntv.cn/ls/playlist.m3u8
+
+#EXTINF:-1 tvg-id="YiTongZongHe" tvg-name="SD" group-title="地方",伊通综合
+http://stream6.jlntv.cn/yt/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FuYuZongHe" tvg-name="SD" group-title="地方",扶余综合
+http://stream6.jlntv.cn/fy/playlist.m3u8
+
+#EXTINF:-1 tvg-id="QianAnZongHe" tvg-name="SD" group-title="地方",乾安综合
+http://stream6.jlntv.cn/qa/playlist.m3u8
+
+#EXTINF:-1 tvg-id="QianGuoZongHePinDao" tvg-name="SD" group-title="地方",前郭综合频道
+http://stream2.jlntv.cn/qg/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="HuiNanXinWenZongHe" tvg-name="SD" group-title="地方",辉南新闻综合
+http://stream5.jlntv.cn/hn/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="LiuHeZongHe" tvg-name="SD" group-title="地方",柳河综合
+http://stream5.jlntv.cn/lh/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="TuMenZongHe" tvg-name="SD" group-title="地方",图们综合
+http://stream6.jlntv.cn/tm/playlist.m3u8
+
+#EXTINF:-1 tvg-id="WuLanChaBuXinWenZongHe" tvg-name="SD" group-title="地方",乌兰察布新闻综合
+http://222.74.233.6/xwzhpd/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="WuLanChaBuJingJiShengHuo" tvg-name="SD" group-title="地方",乌兰察布经济生活
+http://222.74.233.6/jjshpd/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="BaoJiXinWenZongHe" tvg-name="SD" group-title="地方",宝鸡新闻综合
+http://zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226038/index.m3u8
+
+#EXTINF:-1 tvg-id="GuangAnWenLvXiangCun" tvg-name="SD" group-title="地方",广安文旅乡村
+http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8
+
+#EXTINF:-1 tvg-id="YaAnYuChengPinDao" tvg-name="SD" group-title="地方",雅安雨城频道
+https://m3u8channel-yc.yunxya.com/nmip-media/channellive/channel100103/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FuShunZongHePinDao" tvg-name="SD" group-title="地方",富顺综合频道
+http://pili-live-hls.145.i2863.com/i2863-145/live_145_906964.m3u8
+
+#EXTINF:-1 tvg-id="ChaoTianXinWenZongHe" tvg-name="SD" group-title="地方",朝天新闻综合
+https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DaYingXinWenZongHe" tvg-name="SD" group-title="地方",大英新闻综合
+http://zb.dyxrmt.cn:10086/hls/P6nlSMxSg/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JinNanYiTao" tvg-name="SD" group-title="地方",津南一套
+https://play.jinnantv.top/live/JNTV1.m3u8
+
+#EXTINF:-1 tvg-id="KaShenZongHe" tvg-name="SD" group-title="地方",喀什综合
+https://hls.quklive.com/live/play-sh-21.quklive.com/1777450703585117.m3u8?auth_key=2092810703-bca859063ba54d7e86a4f4062063ad93-0-50d562a8a9d92d1164de92cb6d54daea
+
+#EXTINF:-1 tvg-id="KaShenErTao" tvg-name="SD" group-title="地方",喀什二套
+https://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0
+
+#EXTINF:-1 tvg-id="ChaYuDianShiTai" tvg-name="SD" group-title="地方",察隅电视台
+http://file.chayutv.com/nmip-media/channellive/channel105276/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ZhaoTongYiTao" tvg-name="SD" group-title="地方",昭通一套
+http://hwapi.yntv.net/ew265l/5fkqnm.m3u8
+
+#EXTINF:-1 tvg-id="ShaoXingXinWenZongHe" tvg-name="SD" group-title="地方",绍兴新闻综合
+http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8
+
+#EXTINF:-1 tvg-id="WuYiXinWenZongHe" tvg-name="SD" group-title="地方",武义新闻综合
+http://play-sh13.quklive.com/live/1707437639053211.m3u8?auth_key=2039926222-0c20643324d74ab6bca329f2864d9615-0-ad7dc9def9f83b2cc7693a23f6d91251
